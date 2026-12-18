@@ -1,0 +1,4 @@
+networkx
+matplotlib
+scipy
+# pyvis  (isteğe bağlı)

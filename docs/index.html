@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akademik Uzmanlık Ağı</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='5' fill='%232e5a4f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<aside class="yan">
+  <a class="marka" href="#/">Akademik<br>Uzmanlık Ağı</a>
+
+  <nav>
+    <p class="grup">Keşfet</p>
+    <a href="#/" data-sayfa="">Genel bakış</a>
+    <a href="#/akademisyenler" data-sayfa="akademisyenler">Akademisyenler</a>
+    <a href="#/alanlar" data-sayfa="alanlar">Alanlar</a>
+    <a href="#/universiteler" data-sayfa="universiteler">Üniversiteler</a>
+
+    <p class="grup">Sorgular</p>
+    <a href="#/yol" data-sayfa="yol">En kısa yol</a>
+    <a href="#/benzer" data-sayfa="benzer">Benzer akademisyenler</a>
+    <a href="#/merkezi" data-sayfa="merkezi">Merkezi düğümler</a>
+    <a href="#/guclu" data-sayfa="guclu">Güçlü alanlar</a>
+    <a href="#/benzer-universiteler" data-sayfa="benzer-universiteler">Benzer üniversiteler</a>
+    <a href="#/isbirligi" data-sayfa="isbirligi">İşbirliği önerileri</a>
+    <a href="#/nadir" data-sayfa="nadir">Nadir alanlar</a>
+    <a href="#/danisman" data-sayfa="danisman">Danışman önerisi</a>
+
+    <p class="grup">Graf yapısı</p>
+    <a href="#/bilesenler" data-sayfa="bilesenler">Bağlantılı bileşenler</a>
+    <a href="#/topluluklar" data-sayfa="topluluklar">Topluluklar</a>
+    <a href="#/hiyerarsi" data-sayfa="hiyerarsi">Alan hiyerarşisi</a>
+
+    <p class="grup">Görseller ve ölçüm</p>
+    <a href="#/etkilesimli" data-sayfa="etkilesimli">Etkileşimli graflar</a>
+    <a href="#/cizimler" data-sayfa="cizimler">Çizimler</a>
+    <a href="#/performans" data-sayfa="performans">Performans</a>
+    <a href="#/veri" data-sayfa="veri">Veri raporu</a>
+  </nav>
+
+  <div class="gecmis" id="gecmis"></div>
+</aside>
+
+<div class="govde">
+  <header class="ust">
+    <div class="arama">
+      <input id="arama" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Akademisyen, alan ya da üniversite ara  (ör. aykut, deep learning, ODTÜ)">
+      <div class="arama-sonuc" id="arama-sonuc" hidden></div>
+    </div>
+  </header>
+
+  <main id="icerik" tabindex="-1">
+    <noscript><p>Bu sayfa JavaScript gerektirir.</p></noscript>
+  </main>
+</div>
+
+<script src="veri.js"></script>
+<script src="uygulama.js"></script>
+</body>
+</html>

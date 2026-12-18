@@ -1,0 +1,46 @@
+[
+ {
+  "ad_soyad": "Attila Gürsoy",
+  "unvan": "Prof. Dr.",
+  "universite": "Koc University",
+  "universite_tr": "Koç Üniversitesi",
+  "universite_sirasi": 1,
+  "ulke": "Turkey",
+  "calisma_alanlari": [
+   "Protein Structure and Dynamics",
+   "Bioinformatics and Genomic Networks",
+   "Computational Drug Discovery Methods",
+   "Machine Learning in Bioinformatics",
+   "Enzyme Structure and Function"
+  ],
+  "openalex_id": "A5036278069",
+  "yayin_sayisi": 233,
+  "atif_sayisi": 11989,
+  "kaynak": "scrape_edildi"
+ },
+ {
+  "ad_soyad": "",
+  "universite_tr": "X Üni",
+  "calisma_alanlari": [
+   "ML"
+  ]
+ },
+ {
+  "ad_soyad": "Ali Veli",
+  "universite_tr": "X Üni",
+  "calisma_alanlari": []
+ },
+ {
+  "ad_soyad": "Ayşe",
+  "calisma_alanlari": [
+   "ML"
+  ]
+ },
+ "bu bir kayıt değil",
+ {
+  "ad_soyad": "Can",
+  "unvan": null,
+  "universite_tr": "Y Üni",
+  "calisma_alanlari": "ML|NLP|ML"
+ }
+]
