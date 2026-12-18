@@ -3,7 +3,7 @@
 Türkiye'deki 41 üniversitenin Bilgisayar Mühendisliği bölümlerinden 684 akademisyenin
 çalışma alanlarını dört farklı graf ile modelleyen Python uygulaması.
 
-**Web arayüzü:** https://KULLANICI_ADI.github.io/DEPO_ADI/
+**Web arayüzü:** https://eneserkani.github.io/akademik-uzmanlik-agi/
 
 ## Kurulum
 
@@ -74,8 +74,7 @@ Etkileşimli graflar vis-network kütüphanesini internetten yükler.
 
 Depoda **Settings → Pages** bölümünde *Source* olarak **Deploy from a branch** seçin.
 *Branch* olarak `main`, klasör olarak `/docs` seçip kaydedin. Bir iki dakika sonra arayüz
-`https://KULLANICI_ADI.github.io/DEPO_ADI/` adresinde açılır. Bu README'nin başındaki bağlantıdaki
-`KULLANICI_ADI` ve `DEPO_ADI` kısımlarını kendi kullanıcı adınız ve depo adınızla değiştirin.
+`https://eneserkani.github.io/akademik-uzmanlik-agi/` adresinde açılır. Bu README'nin başındaki bağlantıdaki
 
 ## Dosyalar
 
